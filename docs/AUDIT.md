@@ -1,0 +1,3 @@
+# Phase 01 — audyt i baseline
+
+Baseline: cf8c08c1483533c071dff23b04a190ebdde6fd17. Pełne drzewo, 11 instrukcji, 10 wcześniejszych katalogów rozwiązań, 24 dokumenty Markdown. Brak README i CI. Przejrzano wszystkie instrukcje i wcześniejsze odpowiedzi tekstowe w ramach rozmowy; pliki binarne nie zostały otwarte ani uruchomione. Znane ryzyka: Exercise 04 dane per uczestnik; 06 ścieżka ERD i konkurencja parkingu; 07 idempotencja i transakcje; 08 column security i walidacja; 09 TTL i retry; 10 BPF, chart, self-booking; 11 tożsamość agentów. Opracowania Solutions korygują te ryzyka; nie są dowodem wykonania testów. Źródła i licencje wymagają potwierdzenia przed dystrybucją.

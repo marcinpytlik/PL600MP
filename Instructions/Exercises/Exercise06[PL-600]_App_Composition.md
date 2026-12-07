@@ -21,7 +21,7 @@ A Minimal Viable Product (MVP) has been developed for Phase 1, visitor tracking,
 
 The entity relationship diagram for the MVP is as follows:
 
-![mvp_erd](/PL-600-Microsoft-Power-Platform-Solution-Architect/Instructions/media/mvp_erd.png)
+![mvp_erd](../media/mvp_erd.png)
 
 The contact table has been used for the Visitor entity. The user table has been used for security staff and employees.
 
@@ -135,3 +135,4 @@ In this exercise you will determine how many solutions are required and and how 
 1. Estimate the number and type of other components that will be required for the full business solution.
 1. Determine if you need to segment the solution and if you should use horizontal splitting or vertical layering.
 1. Map the components onto each solution.
+

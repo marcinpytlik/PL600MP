@@ -1,0 +1,2 @@
+# ADR-001 — granice bezpieczeństwa i transakcji
+Status: proposed. Kontekst: aplikacje i flows współdzielą Dataverse. Decyzja: egzekwuj uprawnienia na serwerze, role i column profiles; używaj synchronicznego plug-inu/Custom API dla wymaganej atomowości, flow dla procesów asynchronicznych. Alternatywy: wyłącznie UI (odrzucona — API), flow jako blokada zapisu (odrzucona — po zapisie). Konsekwencje: kod, testy współbieżności, obsługa konfliktów i monitoring. Testy: równoległy rabat/parking/allowance, próby API bez uprawnień.
